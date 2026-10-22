@@ -1,0 +1,78 @@
+{
+  "tests": 10,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "MajorsABC\/CACC",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "MatchesExpected\/0",
+          "value_param": "48-byte object <01-00 01-01 01-01 CD-CD A0-C5 54-58 83-02 00-00 41-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/1",
+          "value_param": "48-byte object <00-00 01-01 01-00 CD-CD 20-F6 54-58 83-02 00-00 41-3D 46-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/2",
+          "value_param": "48-byte object <00-01 01-01 01-01 CD-CD 50-FD 54-58 83-02 00-00 42-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/3",
+          "value_param": "48-byte object <00-00 01-01 01-00 CD-CD D0-FA 54-58 83-02 00-00 42-3D 46-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/4",
+          "value_param": "48-byte object <01-00 01-01 01-01 CD-CD 30-FA 54-58 83-02 00-00 43-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/5",
+          "value_param": "48-byte object <01-00 00-01 01-00 CD-CD 40-F4 54-58 83-02 00-00 43-3D 46-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "name": "MajorsGD\/CACC",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "MatchesExpected\/0",
+          "value_param": "48-byte object <01-00 01-01 01-01 CD-CD 80-C7 54-58 83-02 00-00 47-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/1",
+          "value_param": "48-byte object <01-00 01-00 01-00 CD-CD D0-D1 54-58 83-02 00-00 47-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/2",
+          "value_param": "48-byte object <01-00 01-01 01-01 CD-CD A0-4C 55-58 83-02 00-00 44-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "MatchesExpected\/3",
+          "value_param": "48-byte object <01-00 01-01 00-00 CD-CD D0-53 55-58 83-02 00-00 44-3D 54-20 64-65 74-00 00-00 00-00 00-00 00-00 07-00 00-00 00-00 00-00 0F-00 00-00 00-00 00-00>",
+          "file": "C:\\Ostap_Boychuk\\Games_Eng2\\c00301627\\lab7\\test\\lab07_tests.cpp",
+          "line": 25
+        }
+      ]
+    }
+  ]
+}

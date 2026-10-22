@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-src/googlemock/CMakeLists.txt
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-src/googlemock/cmake/gmock.pc.in
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-src/googlemock/cmake/gmock_main.pc.in
+C:/Program Files/CMake/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CheckIncludeFile.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CheckLibraryExists.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/FindThreads.cmake

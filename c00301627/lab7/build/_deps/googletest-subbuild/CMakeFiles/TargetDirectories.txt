@@ -1,0 +1,3 @@
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/_deps/googletest-subbuild/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,5 @@
+if(EXISTS "C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/lab07_tests_e3b0c442_Release_tests.cmake")
+  include("C:/Ostap_Boychuk/Games_Eng2/c00301627/lab7/build/lab07_tests_e3b0c442_Release_tests.cmake")
+else()
+  add_test(lab07_tests_NOT_BUILT lab07_tests_NOT_BUILT)
+endif()

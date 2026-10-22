@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Ostap_Boychuk\Games_Eng2\c00301627\lab7\src\payment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Ostap_Boychuk\Games_Eng2\c00301627\lab7\src\payment.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Ostap_Boychuk\Games_Eng2\c00301627\lab7\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{B6C568F4-7C9D-3BBD-8BFA-32AE15B0A4B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{56FAE70E-9174-3139-820B-478E321749D9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
