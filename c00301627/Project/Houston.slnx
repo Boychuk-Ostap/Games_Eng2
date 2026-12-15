@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Houston/Houston.vcxproj" Id="be560c50-adfc-492e-b361-367dd13976f9" />
+  <Project Path="HoustonTests/HoustonTests.vcxproj" Id="e1d7147c-2617-4f10-82a6-2ef10cda32ca" />
+</Solution>
